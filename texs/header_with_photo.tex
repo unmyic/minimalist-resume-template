@@ -1,15 +1,12 @@
 \begin{tblr}{
   width=\linewidth,
-  colspec={Q[l,2.6cm] X[c] Q[r,2.6cm]}, % ← ① 改宽度
+  colspec={Q[l,2.6cm] X[c] Q[r,2.6cm]},
   columns={colsep=2pt},
-  row{1}={ht=4.8em, font=\Huge\scshape}, % ← ② 行高略调大
-  row{3}={ht=2.2em, abovesep=0pt},       % ← ③ 行高略调大
+  row{1}={ht=4.8em, font=\Huge\scshape},
+  row{2}={ht=2.2em, abovesep=0pt},   % 只有2行了，这里改成 row{2}
 }
-  % 第1行：中间列显示姓名；右列放头像（跨3行）
-  & 司丽丽 & \SetCell[r=3]{f}\includegraphics[width=0.95in]{images/avatar.jpg} \\ % ← ④ 改名字 & 照片大小/扩展名
-  % 第2行：个人信息
-  % & \boy\dotSep \calendar{2003.08}\dotSep \hometown{浙江 嘉兴}\dotSep \identity{共青团员} & \\ % ← ⑤ 修改生日/籍贯/政治面貌示例
-  % 第3行：联系方式
-  & \phone{153-9405-6058}\dotSep \email{3272430884@qq.com}\dotSep \github[silili121]{https://github.com/silili121} & \\ % ← ⑥ 修改电话/邮箱/GitHub格式
+  % 第1行：姓名 + 头像跨2行
+  & 司丽丽 & \SetCell[r=2]{f}\includegraphics[width=0.95in]{images/avatar.jpg} \\
+  % 第2行（你原来的第3行）：联系方式
+  & \phone{153-9405-6058}\dotSep \email{3272430884@qq.com}\dotSep \github[silili121]{https://github.com/silili121} \\
 \end{tblr}
-
