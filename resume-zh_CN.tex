@@ -2,7 +2,7 @@
 % !TEX encoding = UTF-8 Unicode
 % !Mode:: "TeX:UTF-8"
 
-\documentclass{resume}
+\documentclass{resume} % Use the resume.cls style
 \usepackage{stys/zh_CN-Adobefonts_external} % Simplified Chinese Support using external fonts (./fonts/zh_CN-Adobe/)
 % \usepackage{stys/NotoSansSC_external}
 % \usepackage{stys/NotoSerifCJKsc_external}
@@ -10,8 +10,10 @@
 \usepackage{stys/linespacing_fix} % disable extra space before next section
 \usepackage{bookmark}
 \usepackage{cite}
-% \usepackage{graphicx} % for header_with_photo. avatar
-% \usepackage{tabularray} % for header_with_photo
+\usepackage{graphicx} % for header_with_photo. avatar
+\usepackage{tabularray} % for header_with_photo
+\geometry{top=6mm, bottom=20mm, left=18mm, right=18mm}
+
 
 \begin{document}
 \pagenumbering{gobble} % suppress displaying page number
@@ -20,8 +22,8 @@
 % \settitlelinestyle{partialbg}
 % \settitlelinestyle{fullbg}
 
-% \input{texs/header_with_photo} % uncomment line #13 #14!
-\input{texs/header}
+\input{texs/header_with_photo} % uncomment line #13 #14!
+% \input{texs/header}
 \input{texs/sections}
 
 %% Reference
