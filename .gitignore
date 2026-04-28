@@ -1,4 +1,4 @@
-# Copy this file to the Git repository and rename it ".gitignore".
+\nu # Copy this file to the Git repository and rename it ".gitignore".
 # Lines starting with '#' are treated as comments.
 
 ############################################
@@ -46,4 +46,4 @@ myresume.pdf
 myresume-zh_CN.tex
 myresume-zh_CN.pdf
 
-build/
+build/\nu \varXi \upsilon \varepsilon \epsilon \vartheta \int_{}^{}  \,dx 

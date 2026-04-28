@@ -12,6 +12,19 @@
 \usepackage{cite}
 \usepackage{graphicx} % for header_with_photo. avatar
 \usepackage{tabularray} % for header_with_photo
+\usepackage[most]{tcolorbox} % 圆角小标签
+% 定义一个圆角浅蓝标签命令：\bluebadge{文本}
+\newtcbox{\badge}{on line, arc=2pt, boxrule=0pt,
+  colback=blue!10, colframe=blue!10,
+  left=3pt,right=3pt,top=0.2pt,bottom=0.2pt,
+  boxsep=0.6pt, nobeforeafter}
+\newcommand{\bluebadge}[1]{\badge{\textcolor{blue!70!black}{#1}}}
+\newtcbox{\highlightbadge}{on line,
+  arc=3pt, boxrule=0pt, colback=blue!15, colframe=blue!15,
+  left=6pt,right=6pt,top=2pt,bottom=2pt,
+  boxsep=1pt, nobeforeafter}
+\newcommand{\volunteerhours}[1]{%
+  \highlightbadge{\faiconsix{clock}\ \textbf{累计志愿服务时长：#1}}}
 \geometry{top=6mm, bottom=20mm, left=18mm, right=18mm}
 
 
